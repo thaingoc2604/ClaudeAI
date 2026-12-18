@@ -1,0 +1,49 @@
+{
+    "enabledPlugins":  {
+                           "commit-commands@claude-plugins-official":  true,
+                           "claude-md-management@claude-plugins-official":  true,
+                           "pr-review-toolkit@claude-plugins-official":  true,
+                           "agent-sdk-dev@claude-plugins-official":  true,
+                           "plugin-dev@claude-plugins-official":  true,
+                           "explanatory-output-style@claude-plugins-official":  true,
+                           "learning-output-style@claude-plugins-official":  true,
+                           "github@claude-plugins-official":  true,
+                           "gitlab@claude-plugins-official":  true,
+                           "asana@claude-plugins-official":  true,
+                           "linear@claude-plugins-official":  true,
+                           "firebase@claude-plugins-official":  true,
+                           "postman@claude-plugins-official":  true,
+                           "typescript-lsp@claude-plugins-official":  true,
+                           "pyright-lsp@claude-plugins-official":  true,
+                           "jdtls-lsp@claude-plugins-official":  true,
+                           "sap-arc1-kit@claude-sap-kit":  true,
+                           "arc-1@arc-1":  true,
+                           "ecc@ecc":  true
+                       },
+    "extraKnownMarketplaces":  {
+                                   "claude-plugins-official":  {
+                                                                   "source":  {
+                                                                                  "source":  "github",
+                                                                                  "repo":  "anthropics/claude-plugins-official"
+                                                                              }
+                                                               },
+                                   "claude-sap-kit":  {
+                                                          "source":  {
+                                                                         "source":  "github",
+                                                                         "repo":  "silvius1996/claude-sap-kit"
+                                                                     }
+                                                      },
+                                   "ecc":  {
+                                               "source":  {
+                                                              "source":  "github",
+                                                              "repo":  "affaan-m/ecc"
+                                                          }
+                                           },
+                                   "arc-1":  {
+                                                 "source":  {
+                                                                "source":  "github",
+                                                                "repo":  "arc-mcp/arc-1"
+                                                            }
+                                             }
+                               }
+}
